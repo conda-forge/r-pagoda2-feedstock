@@ -3,7 +3,7 @@
 
 package:
   name: r-pagoda2
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 92e8478a509abe92bf1e909db441cd4104504c85d92cd5d0c3e10123693e0796
 
 build:
-  number: 0
+  number: 1
   rpaths:
     - lib/R/lib/
     - lib/
